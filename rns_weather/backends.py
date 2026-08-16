@@ -70,7 +70,10 @@ def forecast(lat, lon, hourly=False, limit=14):
         })
     if not periods:
         return None
-    return {"place": place, "lat": lat, "lon": lon, "periods": periods}
+    out = {"place": place, "lat": lat, "lon": lon, "periods": periods}
+    if props.get("timeZone"):
+        out["tz"] = props["timeZone"]     # IANA tz -> caller can show local time
+    return out
 
 
 def health():

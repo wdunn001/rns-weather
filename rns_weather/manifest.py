@@ -23,7 +23,7 @@ MANIFEST = {
              "lon": {"type": "float?", "desc": "longitude in decimal degrees"},
              "hourly": {"type": "bool", "desc": "hourly instead of day/night periods (default false)"},
              "limit": {"type": "int<=24", "desc": "max forecast periods (default 14)"}},
-         "response": {"place": "str", "lat": "float", "lon": "float",
+         "response": {"place": "str", "lat": "float", "lon": "float", "tz": "str?",
                       "periods": "[{name,temp,unit,wind,short,detailed,is_day}]"}},
         {"op": "geo", "summary": "Forward-geocode a place to a coordinate", "auth": "none",
          "request": {"q": {"type": "str!", "desc": "free-text place/address query"}},
