@@ -12,15 +12,15 @@ Reticulum" that speak [MeshAPI](https://github.com/wdunn001/meshapi).
 ## How it works
 
 ```
-NomadNet / MeshAPI client ──mesh──▶ rns-weather (fc / geo ops)
+NomadNet / MeshAPI client ──mesh──> rns-weather (fc / geo ops)
                                         │
-                     place text ─▶ Nominatim (local, .88)  ─▶ lat/lon
+                     place text ─> Nominatim (local, .88)  ─> lat/lon
                                         │
-                             lat/lon ─▶ api.weather.gov (NWS) ─▶ forecast
+                             lat/lon ─> api.weather.gov (NWS) ─> forecast
 ```
 
 - **`rns_weather.backends`** provides `geocode()` (local Nominatim) and `forecast()`
-  (NWS `/points` → forecast periods). Stdlib urllib only; NWS needs a descriptive
+  (NWS `/points` -> forecast periods). Stdlib urllib only; NWS needs a descriptive
   User-Agent (set via `NWS_UA`).
 - **`rns_weather.render`** renders a forecast as micron for the NomadNet node page.
 - **`rns_weather.server`** is the MeshAPI controller (`fc`, `geo` ops, `__manifest__`).
