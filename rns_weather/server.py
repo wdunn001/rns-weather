@@ -172,7 +172,7 @@ def main():
             dest.announce()
             RNS.log("[rns-weather] announced")
         else:
-            RNS.log("[rns-weather] NOT announcing -- NWS unreachable", RNS.LOG_WARNING)
+            RNS.log("[rns-weather] NOT announcing: NWS unreachable", RNS.LOG_WARNING)
         time.sleep(ANNOUNCE_INTERVAL)
 
 
