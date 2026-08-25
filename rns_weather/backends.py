@@ -3,7 +3,7 @@ then fetch a forecast from the US National Weather Service (api.weather.gov).
 
 Nominatim is on the LAN (fast, private); NWS is an outbound HTTPS call (US only,
 no key, but it REQUIRES a descriptive User-Agent or it 403s). Everything is
-stdlib urllib -- no third-party HTTP dep.
+stdlib urllib, with no third-party HTTP dep.
 """
 import json
 import os
